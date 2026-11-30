@@ -26,7 +26,7 @@
   <tr>
     <td width="50%" align="left" valign="top">
       <p>
-        Sou <strong>William Jesus</strong>, estudante de Engenheiro de Software e desenvolvedor full-stack com mais de <strong>3 anos de experiência prática</strong> focado em aplicações web, interfaces e sistemas.
+        Sou <strong>William Jesus</strong>, estudante de Engenharia de Software e desenvolvedor full-stack com mais de <strong>3 anos de experiência prática</strong> focado em aplicações web, interfaces e sistemas.
       </p>
       <p>
         Trabalho principalmente com o ecossistema <strong>React, Next.js e TypeScript</strong>, além de desenvolver soluções envolvendo backend, bancos de dados, processamento local e aplicações desktop.
